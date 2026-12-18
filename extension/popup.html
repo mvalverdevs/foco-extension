@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="panel.css">
+<style>body { width: 340px; padding: 16px; }</style>
+</head>
+<body>
+  <div class="cabecera">
+    <h1>Foco</h1>
+    <div class="pestanas" role="tablist">
+      <button id="tab-hoy" role="tab">Hoy</button>
+      <button id="tab-paginas" role="tab">Páginas</button>
+    </div>
+  </div>
+  <section id="hoy">
+    <div id="hoy-lista"></div>
+    <div class="nota separa" id="hoy-desbloqueos"></div>
+  </section>
+  <section id="paginas" hidden>
+    <div class="nota" style="margin-bottom:10px">Minutos al día en cada página. El contador vuelve a cero a medianoche.</div>
+    <div id="paginas-lista"></div>
+    <div class="separa">
+      <label for="nueva"><strong>Añadir página</strong></label>
+      <div class="anadir">
+        <input type="text" id="nueva" placeholder="youtube.com">
+        <input type="number" id="nueva-minutos" min="1" max="600" value="15" aria-label="Minutos al día de la página nueva">
+        <button class="verde" id="anadir">Añadir</button>
+      </div>
+      <div class="error" id="error"></div>
+      <div class="nota">El navegador te pedirá permiso para poner el temporizador en esa web.</div>
+    </div>
+    <div class="separa">
+      <label class="opcion" style="margin-top:0"><input type="checkbox" id="videos"> Bloquear los vídeos de LinkedIn</label>
+      <label class="opcion">Desbloqueos al día: <input type="number" id="desbloqueos" min="0" max="10"> de 5 min</label>
+    </div>
+  </section>
+  <script src="comun.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

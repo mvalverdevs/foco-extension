@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 13px/1.4 system-ui, -apple-system, sans-serif; color: #1f2328; }
+[hidden] { display: none !important; }
+.cabecera { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.cabecera h1 { font-size: 16px; margin: 0; }
+.pestanas { display: flex; gap: 4px; background: #eceef1; border-radius: 8px; padding: 3px; }
+.pestanas button { border: 0; border-radius: 6px; padding: 6px 12px; font: 600 13px system-ui, sans-serif; cursor: pointer; background: transparent; color: #1f2328; }
+.pestanas button[aria-selected="true"] { background: #fff; }
+.fila { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+.fila .arriba { display: flex; justify-content: space-between; }
+.fila .cifra { color: #57606a; font-variant-numeric: tabular-nums; }
+.barra { height: 6px; background: #e5e7eb; border-radius: 3px; overflow: hidden; }
+.barra div { height: 100%; background: #2f6f4f; }
+.barra div.lleno { background: #c0392b; }
+.apagado { opacity: .45; }
+.nota { font-size: 12px; color: #57606a; }
+.separa { border-top: 1px solid #e1e4e8; padding-top: 12px; margin-top: 12px; }
+.pagina { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.pagina .dominio { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
+.pagina .aviso { font-size: 11px; color: #c0392b; display: block; font-weight: 400; }
+input[type=number] { width: 56px; padding: 5px 6px; border: 1px solid #d0d7de; border-radius: 6px; font: 13px system-ui, sans-serif; }
+input[type=text] { flex: 1; min-width: 0; padding: 7px 8px; border: 1px solid #d0d7de; border-radius: 6px; font: 13px system-ui, sans-serif; }
+.quitar { border: 0; background: none; cursor: pointer; color: #57606a; font-size: 16px; width: 28px; height: 28px; }
+.anadir { display: flex; gap: 6px; margin-top: 6px; }
+.verde { border: 0; background: #2f6f4f; color: #fff; border-radius: 6px; padding: 0 12px; font: 600 13px system-ui, sans-serif; cursor: pointer; }
+.enlace { border: 0; background: none; padding: 0; color: #2f6f4f; font: inherit; cursor: pointer; text-decoration: underline; }
+.error { color: #c0392b; font-size: 12px; min-height: 16px; margin-top: 4px; }
+label.opcion { display: flex; gap: 8px; align-items: center; margin-top: 10px; }
+.nombre { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.logo { width: 16px; height: 16px; border-radius: 3px; flex: none; }
+.pagina .dominio .aviso { margin-left: 24px; }
