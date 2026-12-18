@@ -104,7 +104,8 @@
     }
     if (turno !== ultimoPintado) return;
     $('#paginas-lista').replaceChildren(...filas);
-    $('#videos').checked = ajustes.bloquearVideosLinkedin;
+    $('#videos-linkedin').checked = ajustes.bloquearVideosLinkedin;
+    $('#videos-instagram').checked = ajustes.bloquearVideosInstagram;
     $('#desbloqueos').value = ajustes.desbloqueosAlDia;
   }
 
@@ -147,7 +148,8 @@
     $('#tab-paginas').addEventListener('click', () => verPestana('paginas'));
     $('#anadir').addEventListener('click', anadir);
     $('#nueva').addEventListener('keydown', (e) => { if (e.key === 'Enter') anadir(); });
-    $('#videos').addEventListener('change', () => { ajustes.bloquearVideosLinkedin = $('#videos').checked; guardar(); });
+    $('#videos-linkedin').addEventListener('change', () => { ajustes.bloquearVideosLinkedin = $('#videos-linkedin').checked; guardar(); });
+    $('#videos-instagram').addEventListener('change', () => { ajustes.bloquearVideosInstagram = $('#videos-instagram').checked; guardar(); });
     $('#desbloqueos').addEventListener('change', () => {
       ajustes.desbloqueosAlDia = Math.min(10, Math.max(0, parseInt($('#desbloqueos').value, 10) || 0));
       $('#desbloqueos').value = ajustes.desbloqueosAlDia;

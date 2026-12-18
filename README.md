@@ -7,9 +7,10 @@ enganchado en las redes sociales sin darte cuenta.
   abajo a la izquierda con el tiempo que te queda hoy en esa web. Solo cuenta
   mientras tienes la pestaña delante (o el panel de Foco abierto encima). Al
   llegar al límite, la página se desenfoca y se tapa hasta medianoche.
-- **Vídeos de LinkedIn bloqueados**: en el hueco del vídeo se ve su portada muy
+- **Vídeos de LinkedIn e Instagram bloqueados** (publicaciones, reels e
+  historias): en el hueco del vídeo se ve su portada, o un fotograma, muy
   desenfocada con un candado y «Vídeo bloqueado». El vídeo ni se reproduce ni
-  suena.
+  suena. Se activa o se quita para cada red en el panel.
 - **Tus propias páginas**: en el icono de Foco → «Páginas» → «Añadir página».
   El navegador pide permiso para esa web; sin él no hay temporizador (la lista
   lo avisa y deja darlo después).
@@ -18,7 +19,7 @@ enganchado en las redes sociales sin darte cuenta.
   defecto, 2 veces al día en total.
 - **Panel**: «Hoy» muestra lo que llevas en cada web, en directo y con su logo;
   en «Páginas» se cambian los minutos de cada una (15 por defecto), los
-  desbloqueos al día y el bloqueo de vídeos.
+  desbloqueos al día y el bloqueo de vídeos de cada red.
 
 ## Instalar
 
@@ -39,10 +40,13 @@ almacén de iconos del propio Chrome, no de ningún servicio externo.
 
 ## Limitaciones
 
-- El bloqueo de vídeos depende de cómo LinkedIn monta su página, que cambia a
-  menudo: si un día vuelven a verse los vídeos o el botón de play, es por eso.
-- El bloqueo de vídeos es solo para LinkedIn. En el resto de webs hay
-  temporizador, pero los vídeos se ven.
+- El bloqueo de vídeos depende de cómo LinkedIn e Instagram montan su página,
+  que cambia a menudo: si un día vuelven a verse los vídeos o el botón de play,
+  es por eso.
+- En Instagram, para el fondo desenfocado se descarga el primer segundo del
+  vídeo; luego se corta.
+- El bloqueo de vídeos es solo para LinkedIn e Instagram. En el resto de webs
+  hay temporizador, pero los vídeos se ven.
 - Es un freno, no un candado: el límite se puede subir desde el panel.
 
 ## Cómo está hecho
@@ -51,7 +55,7 @@ almacén de iconos del propio Chrome, no de ningún servicio externo.
 |---|---|
 | `extension/comun.js` | Ajustes, uso de hoy y utilidades que comparten todas las piezas. |
 | `extension/temporizador.js` | La píldora, el muro de tiempo agotado y el desbloqueo (en un shadow root cerrado). |
-| `extension/linkedin.js` | El bloqueo de los vídeos de LinkedIn. |
+| `extension/videos.js` | El bloqueo de los vídeos de LinkedIn e Instagram. |
 | `extension/fondo.js` | Registra el temporizador en las páginas añadidas que tienen permiso. |
 | `extension/panel.js`, `panel.css` | El panel del icono y la página de opciones (son el mismo). |
 

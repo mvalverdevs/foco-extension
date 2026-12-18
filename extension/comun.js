@@ -9,6 +9,7 @@ var FOCO_POR_DEFECTO = {
     { id: 'x', nombre: 'X', dominios: ['x.com', 'twitter.com'], minutos: 15, activo: true, fija: true },
   ],
   bloquearVideosLinkedin: true,
+  bloquearVideosInstagram: true,
   desbloqueosAlDia: 2,
   minutosDesbloqueo: 5,
 };

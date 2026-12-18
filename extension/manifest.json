@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Foco",
-  "version": "1.3.0",
-  "description": "Temporizador en las redes sociales y vídeos de LinkedIn bloqueados.",
+  "version": "1.4.1",
+  "description": "Temporizador en las redes sociales y vídeos de LinkedIn e Instagram bloqueados.",
   "permissions": [
     "storage",
     "scripting",
@@ -27,11 +27,12 @@
   "content_scripts": [
     {
       "matches": [
-        "*://*.linkedin.com/*"
+        "*://*.linkedin.com/*",
+        "*://*.instagram.com/*"
       ],
       "js": [
         "comun.js",
-        "linkedin.js"
+        "videos.js"
       ],
       "run_at": "document_start"
     },
