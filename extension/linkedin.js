@@ -110,10 +110,6 @@
     }
   }
 
-  // Lo que LinkedIn pinta encima del aviso desde fuera de la caja (el botón de
-  // play, por ejemplo): se mira qué hay en varios puntos del aviso y se esconde
-  // lo que quede por encima y dentro de su recuadro. Lo más grande (la barra
-  // superior de LinkedIn al hacer scroll) no cabe dentro y no se toca.
   // Lo fijo en pantalla (la barra de arriba de LinkedIn, el chat) pasa por
   // encima del vídeo al hacer scroll: eso nunca se toca.
   function esFijo(el) {
@@ -124,6 +120,9 @@
     return false;
   }
 
+  // Lo que LinkedIn pinta encima del aviso desde fuera de la caja (el botón de
+  // play, por ejemplo): se mira qué hay en varios puntos del aviso y se esconde
+  // lo que quede por encima y dentro de su recuadro.
   function quitarLoQueTapa(aviso) {
     const r = aviso.getBoundingClientRect();
     if (!r.width || !r.height || r.bottom < 0 || r.top > innerHeight) return;

@@ -17,15 +17,6 @@ async function focoLeerAjustes() {
   const { ajustes } = await chrome.storage.sync.get('ajustes');
   const base = structuredClone(FOCO_POR_DEFECTO);
   if (!ajustes) return base;
-  // Ajustes de la 1.0 (límites y activos por red, sin lista de páginas).
-  if (!Array.isArray(ajustes.sitios)) {
-    for (const s of base.sitios) {
-      if (ajustes.limites?.[s.id]) s.minutos = ajustes.limites[s.id];
-      if (ajustes.activos && s.id in ajustes.activos) s.activo = ajustes.activos[s.id];
-    }
-    base.bloquearVideosLinkedin = ajustes.bloquearVideosLinkedin ?? base.bloquearVideosLinkedin;
-    return base;
-  }
   return { ...base, ...ajustes };
 }
 
